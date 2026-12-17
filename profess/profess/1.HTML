@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#080d18">
+    <meta name="description" content="Portafolio personal de José Escobar, estudiante de Desarrollo de Sistemas e Información.">
+    <title>José Escobar | Portafolio</title>
+    <link rel="stylesheet" href="1.CSS">
+    <script src="1.JS" defer></script>
+</head>
+
+<body>
+
+    <div class="scroll-progress" id="scroll-progress"></div>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- MENU DE NAVEGACION -->
+    <header class="header" id="header">
+
+        <a class="logo" href="#inicio">JE<span>.</span></a>
+
+        <button class="menu-toggle" id="menu-toggle"
+            aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="nav">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav" id="nav">
+            <a href="#inicio" class="nav-link active">Inicio</a>
+            <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+            <a href="#habilidades" class="nav-link">Habilidades</a>
+            <a href="#proyectos" class="nav-link">Proyectos</a>
+            <a href="#contacto" class="nav-link">Contacto</a>
+            <button class="theme-toggle" id="theme-toggle"
+                type="button" aria-label="Cambiar tema">☀</button>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- PRESENTACION -->
+        <section class="hero section" id="inicio">
+
+            <div class="hero-content reveal">
+
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    EN CONSTANTE APRENDIZAJE
+                </div>
+
+                <p class="eyebrow">HOLA, SOY</p>
+
+                <h1>José <span>Escobar</span></h1>
+
+                <h2 class="hero-role">
+                    Estudiante de
+                    <span id="typing-text">Desarrollo de Sistemas</span>
+                    <span class="cursor">|</span>
+                </h2>
+
+                <p class="hero-description">
+                    Me interesa la tecnología, la programación y el diseño
+                    de soluciones digitales. Estoy desarrollando mis
+                    habilidades para convertir ideas en proyectos web.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#proyectos" class="button button-primary">
+                        Explorar proyectos <span>↗</span>
+                    </a>
+
+                    <a href="#sobre-mi" class="button button-outline">
+                        Conocer más
+                    </a>
+                </div>
+
+                <div class="hero-social">
+                    <span>PORTAFOLIO PERSONAL</span>
+                    <span class="social-line"></span>
+                    <span class="social-label">Lima, Perú</span>
+                </div>
+
+            </div>
+
+            <div class="hero-visual reveal">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="profile-card">
+
+                    <div class="profile-top">
+                        <span>MI PERFIL</span>
+                        <span class="window-dots">● ● ●</span>
+                    </div>
+
+                    <div class="monogram">J<span>E</span><i>.</i></div>
+
+                    <div class="profile-bottom">
+                        <strong>José Escobar</strong>
+                        <span>Desarrollador web en formación</span>
+                    </div>
+
+                </div>
+
+                <div class="floating-tag tag-html">
+                    <b>&lt;/&gt;</b> HTML
+                </div>
+
+                <div class="floating-tag tag-css">
+                    <b>✳</b> CSS
+                </div>
+
+                <div class="floating-tag tag-js">
+                    <b>JS</b> JavaScript
+                </div>
+
+                <div class="visual-caption">
+                    IDEAS · CÓDIGO · CREATIVIDAD
+                </div>
+
+            </div>
+
+            <a class="scroll-down" href="#sobre-mi">
+                <span></span> DESLIZA PARA EXPLORAR
+            </a>
+
+        </section>
+
+        <!-- SOBRE MI -->
+        <section class="section about-section" id="sobre-mi">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">UN POCO SOBRE MÍ</p>
+                <h2>Conóceme <span>mejor</span></h2>
+                <p>
+                    Aprender, practicar y crear: así construyo mi camino
+                    en la tecnología.
+                </p>
+            </div>
+
+            <div class="about-grid">
+
+                <article class="about-copy panel reveal">
+
+                    <div class="panel-label">
+                        <span class="label-square"></span>
+                        PRESENTACIÓN
+                    </div>
+
+                    <h3>Siempre hay algo nuevo por aprender.</h3>
+
+                    <p>
+                        Mi nombre es José Escobar y soy estudiante de
+                        Desarrollo de Sistemas e Información. Me interesa
+                        conocer cómo funcionan las aplicaciones y los
+                        sitios web, desde su estructura hasta la interacción
+                        con las personas.
+                    </p>
+
+                    <p>
+                        Actualmente estoy reforzando mis conocimientos
+                        mediante ejercicios y proyectos prácticos.
+                        Mi objetivo es seguir creciendo, resolver problemas
+                        y desarrollar soluciones útiles.
+                    </p>
+
+                    <a href="#contacto" class="text-link">
+                        Conversemos <span>→</span>
+                    </a>
+
+                </article>
+
+                <div class="values-grid reveal">
+
+                    <article class="value-card">
+                        <span class="value-number">01</span>
+                        <div class="value-icon">⌘</div>
+                        <h3>Curiosidad</h3>
+                        <p>
+                            Interés por descubrir nuevas herramientas
+                            y tecnologías.
+                        </p>
+                    </article>
+
+                    <article class="value-card">
+                        <span class="value-number">02</span>
+                        <div class="value-icon">◈</div>
+                        <h3>Creatividad</h3>
+                        <p>
+                            Buscar distintas formas de resolver una idea
+                            o necesidad.
+                        </p>
+                    </article>
+
+                    <article class="value-card">
+                        <span class="value-number">03</span>
+                        <div class="value-icon">↗</div>
+                        <h3>Constancia</h3>
+                        <p>
+                            Practicar y mejorar paso a paso cada día.
+                        </p>
+                    </article>
+
+                    <article class="value-card">
+                        <span class="value-number">04</span>
+                        <div class="value-icon">◎</div>
+                        <h3>Colaboración</h3>
+                        <p>
+                            Compartir ideas y aprender trabajando
+                            con otras personas.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- HABILIDADES -->
+        <section class="section skills-section" id="habilidades">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">TECNOLOGÍAS Y HERRAMIENTAS</p>
+                <h2>Mis <span>habilidades</span></h2>
+                <p>
+                    Conocimientos que estoy desarrollando durante
+                    mi formación.
+                </p>
+            </div>
+
+            <div class="skills-layout">
+
+                <div class="skills-intro panel reveal">
+
+                    <div class="code-symbol">&lt; / &gt;</div>
+
+                    <h3>Aprendizaje en proceso</h3>
+
+                    <p>
+                        Estos indicadores son referenciales y representan
+                        mi etapa actual de práctica, no certificaciones
+                        ni niveles profesionales.
+                    </p>
+
+                    <div class="learning-note">
+                        <span class="status-dot"></span>
+                        En formación continua
+                    </div>
+
+                </div>
+
+                <div class="skills-list reveal">
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>HTML</span>
+                            <small>En aprendizaje</small>
+                        </div>
+                        <div class="skill-track">
+                            <span style="--level: 65%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>CSS</span>
+                            <small>En aprendizaje</small>
+                        </div>
+                        <div class="skill-track">
+                            <span style="--level: 50%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>JavaScript</span>
+                            <small>En aprendizaje</small>
+                        </div>
+                        <div class="skill-track">
+                            <span style="--level: 35%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Python</span>
+                            <small>Conocimientos básicos</small>
+                        </div>
+                        <div class="skill-track">
+                            <span style="--level: 25%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>SQL</span>
+                            <small>Conocimientos básicos</small>
+                        </div>
+                        <div class="skill-track">
+                            <span style="--level: 25%"></span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="tools-row reveal">
+
+                <span>HERRAMIENTAS DE PRÁCTICA</span>
+
+                <div class="tool-chip">Visual Studio Code</div>
+                <div class="tool-chip">Google Chrome</div>
+                <div class="tool-chip">SQL Server</div>
+                <div class="tool-chip">Git / GitHub · por explorar</div>
+
+            </div>
+
+        </section>
+
+        <!-- PROYECTOS -->
+        <section class="section projects-section" id="proyectos">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">TRABAJOS Y PRÁCTICAS</p>
+                <h2>Mis <span>proyectos</span></h2>
+                <p>
+                    Una selección de ejercicios realizados durante
+                    mi aprendizaje.
+                </p>
+            </div>
+
+            <div class="project-grid">
+
+                <!-- PROYECTO 1 -->
+                <article class="project-card reveal">
+
+                    <div class="project-preview preview-portfolio">
+
+                        <div class="mock-browser">
+                            <span></span><span></span><span></span>
+                        </div>
+
+                        <div class="mock-content">
+                            <div class="mock-sidebar"></div>
+                            <div class="mock-lines">
+                                <i></i><i></i><i></i><b></b>
+                            </div>
+                        </div>
+
+                        <span class="preview-number">01</span>
+
+                    </div>
+
+                    <div class="project-body">
+
+                        <div class="project-meta">
+                            <span>PORTAFOLIO WEB</span>
+                            <span>2026</span>
+                        </div>
+
+                        <h3>Mi página personal</h3>
+
+                        <p>
+                            Un sitio web para presentar mi perfil,
+                            habilidades, trabajos y medios de contacto.
+                        </p>
+
+                        <div class="tag-list">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <button class="project-details" type="button"
+                            data-title="Mi página personal"
+                            data-description="Este portafolio es una práctica de desarrollo web. Está organizado en secciones para presentar mi perfil, habilidades, proyectos y contacto.">
+                            Ver detalles <span>↗</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- PROYECTO 2 -->
+                <article class="project-card reveal">
+
+                    <div class="project-preview preview-motos">
+
+                        <div class="mock-bike">🏍</div>
+
+                        <div class="bike-lines">
+                            <i></i><i></i><i></i>
+                        </div>
+
+                        <span class="preview-number">02</span>
+
+                    </div>
+
+                    <div class="project-body">
+
+                        <div class="project-meta">
+                            <span>DISEÑO WEB</span>
+                            <span>PRÁCTICA</span>
+                        </div>
+
+                        <h3>Venta de motos Pulsar</h3>
+
+                        <p>
+                            Propuesta de una página para mostrar modelos
+                            de motocicletas y sus características.
+                        </p>
+
+                        <div class="tag-list">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+
+                        <button class="project-details" type="button"
+                            data-title="Venta de motos Pulsar"
+                            data-description="Proyecto de práctica enfocado en organizar información de productos, presentar modelos de motocicletas y trabajar la distribución visual de una página.">
+                            Ver detalles <span>↗</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+                <!-- PROYECTO 3 -->
+                <article class="project-card reveal">
+
+                    <div class="project-preview preview-code">
+
+                        <div class="code-window">
+                            <span>function aprender() {</span>
+                            <span class="code-indent">
+                                return "seguir mejorando";
+                            </span>
+                            <span>}</span>
+                        </div>
+
+                        <span class="preview-number">03</span>
+
+                    </div>
+
+                    <div class="project-body">
+
+                        <div class="project-meta">
+                            <span>PROGRAMACIÓN</span>
+                            <span>PRÁCTICA</span>
+                        </div>
+
+                        <h3>Ejercicios de programación</h3>
+
+                        <p>
+                            Prácticas para comprender estructuras,
+                            instrucciones y lógica básica de programación.
+                        </p>
+
+                        <div class="tag-list">
+                            <span>JavaScript</span>
+                            <span>HTML</span>
+                        </div>
+
+                        <button class="project-details" type="button"
+                            data-title="Ejercicios de programación"
+                            data-description="Conjunto de ejercicios realizados para practicar la lógica, el uso de variables, condiciones, eventos y funciones básicas.">
+                            Ver detalles <span>↗</span>
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <p class="project-disclaimer">
+                Nota: las tarjetas describen trabajos de práctica.
+                Agrega capturas o enlaces reales cuando estén disponibles.
+            </p>
+
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="section contact-section" id="contacto">
+
+            <div class="section-heading reveal">
+                <p class="eyebrow">¿TIENES UNA IDEA?</p>
+                <h2>Hablemos de <span>proyectos</span></h2>
+                <p>
+                    Puedes escribirme mediante el formulario o utilizar
+                    los datos de contacto que agregues.
+                </p>
+            </div>
+
+            <div class="contact-grid">
+
+                <div class="contact-copy panel reveal">
+
+                    <div class="contact-orb">JE<span>.</span></div>
+
+                    <h3>Gracias por visitar mi portafolio.</h3>
+
+                    <p>
+                        Estoy interesado en seguir aprendiendo,
+                        compartir ideas y conocer nuevas oportunidades
+                        para desarrollar proyectos.
+                    </p>
+
+                    <div class="contact-detail">
+                        <span>✉</span>
+                        <div>
+                            <small>CORREO</small>
+                            <strong>escobar.tu20@gmail.com</strong>
+                        </div>
+                    </div>
+
+                    <div class="contact-detail">
+                        <span>⌖</span>
+                        <div>
+                            <small>UBICACIÓN</small>
+                            <strong>Villa El Salvador, Lima, Perú</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+                <form class="contact-form panel" id="contact-form">
+
+                    <div class="form-heading">
+                        <h3>Envíame un mensaje</h3>
+                        <span>CONTACTO</span>
+                    </div>
+
+                    <label for="name">Nombre</label>
+                    <input id="name" name="name" type="text"
+                        placeholder="Tu nombre" maxlength="70"
+                        autocomplete="name" required>
+
+                    <label for="email">Correo electrónico</label>
+                    <input id="email" name="email" type="email"
+                        placeholder="tunombre@correo.com" maxlength="120"
+                        autocomplete="email" required>
+
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5"
+                        maxlength="1200"
+                        placeholder="Cuéntame sobre tu consulta o idea..."
+                        required></textarea>
+
+                    <button class="button button-primary submit-button"
+                        type="submit">
+                        Preparar mensaje <span>↗</span>
+                    </button>
+
+                    <p class="form-feedback" id="form-feedback" role="status">
+                        Se abrirá tu aplicación de correo para que puedas
+                        revisar y enviar el mensaje.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PAGINA -->
+    <footer class="footer">
+
+        <a class="logo" href="#inicio">JE<span>.</span></a>
+
+        <p>Diseñado y desarrollado por José Escobar.</p>
+
+        <p class="copyright">
+            © <span id="year"></span> · Todos los derechos reservados.
+        </p>
+
+        <a href="#inicio" class="back-top">VOLVER AL INICIO ↑</a>
+
+    </footer>
+
+    <!-- VENTANA DE DETALLES -->
+    <div class="modal" id="project-modal" aria-hidden="true">
+
+        <div class="modal-backdrop" data-close-modal></div>
+
+        <div class="modal-dialog" role="dialog"
+            aria-modal="true" aria-labelledby="modal-title">
+
+            <button class="modal-close" id="modal-close"
+                type="button" aria-label="Cerrar ventana">×</button>
+
+            <p class="eyebrow">DETALLES DEL PROYECTO</p>
+
+            <h2 id="modal-title">Proyecto</h2>
+
+            <p id="modal-description"></p>
+
+            <button class="button button-outline" id="modal-ok"
+                type="button">Cerrar</button>
+
+        </div>
+
+    </div>
+    <!-- BOTON FLOTANTE DE WHATSAPP -->
+<a
+    class="whatsapp-float"
+    href="https://wa.me/51980292197?text=Hola%20Jos%C3%A9%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20comunicarme%20contigo."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar a José por WhatsApp"
+    title="Escríbeme por WhatsApp"
+>
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path fill="currentColor" d="M16 3C8.83 3 3 8.73 3 15.78c0 2.5.74 4.83 2.02 6.79L3.7 29l6.67-1.73A13.2 13.2 0 0 0 16 28.4c7.17 0 13-5.73 13-12.78S23.17 3 16 3zm0 23.2c-1.85 0-3.66-.5-5.24-1.44l-.38-.23-3.96 1.03 1.06-3.83-.25-.4a10.7 10.7 0 0 1-1.67-5.55c0-5.84 4.68-10.58 10.44-10.58s10.44 4.74 10.44 10.58S21.76 26.2 16 26.2zm5.73-7.93c-.31-.15-1.84-.9-2.13-1-.29-.1-.5-.15-.71.15-.21.31-.81 1-1 1.2-.19.21-.37.23-.68.08-.31-.15-1.31-.48-2.5-1.53-.92-.81-1.54-1.81-1.72-2.12-.18-.31-.02-.48.14-.63.14-.14.31-.37.46-.56.15-.19.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.15-.71-1.69-.97-2.31-.25-.6-.51-.52-.71-.53h-.61c-.21 0-.55.08-.84.39-.29.31-1.1 1.08-1.1 2.63s1.13 3.05 1.29 3.26c.16.21 2.22 3.37 5.37 4.72.75.33 1.34.52 1.8.67.76.24 1.45.21 2 .13.61-.09 1.84-.75 2.1-1.47.26-.72.26-1.34.18-1.47-.08-.13-.29-.21-.6-.36z"/>
+    </svg>
+</a>
+
+    <!-- BOTON VOLVER ARRIBA -->
+    <button class="back-to-top" id="back-to-top"
+        type="button" aria-label="Volver arriba">↑</button>
+
+</body>
+</html>
